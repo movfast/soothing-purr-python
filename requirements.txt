@@ -1,3 +1,7 @@
 pynput
 numpy
 sounddevice
+pygame==2.6.1
+pyobjc-core
+pyobjc-framework-Cocoa
+pyobjc-framework-Quartz
